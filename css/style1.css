@@ -1,0 +1,185 @@
+body{
+    font-family:Arial;
+    margin:0;
+    padding:20px;
+    background:#f2f2f2;
+}
+
+.contenedor-principal{
+    background:transparent;
+    border:none;
+    border-radius:0;
+    padding:15px;
+    max-width:1200px;
+    margin:0 auto;
+}
+
+/* ENCABEZADO ESTILO MAQUETA */
+header.encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 20px 40px;
+    border: 1px solid #aaa;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,.2);
+}
+
+/* HUELLLAS */
+.huellas img {
+    width: 80px;
+    opacity: 0.9;
+}
+
+/* TITULOS CENTRALES */
+.titulos {
+    text-align: center;
+    flex-grow: 1;
+}
+
+.titulos h2 {
+    font-size: 22px;
+    color: #888;
+    font-weight: bold;
+    margin: 0;
+    text-shadow: 1px 1px 2px rgba(0,0,0,.2);
+}
+
+.titulos h1 {
+    font-size: 40px;
+    margin: 0;
+    color: #333;
+    font-weight: bold;
+    text-shadow: 2px 2px 3px rgba(0,0,0,.4);
+}
+
+/* IMAGEN DE MASCOTAS */
+.imagen-header img {
+    width: 200px;
+    border-radius: 5px;
+}
+
+nav{
+    background:#8b7d7b;
+    padding:10px;
+    text-align:center;
+    border:2px solid #999;
+    border-radius:8px;
+    margin-bottom:15px;
+}
+
+nav a{
+    margin:0 15px;
+}
+
+.container{
+    display:flex;
+    justify-content:space-between;
+    padding:0;
+    background:transparent;
+    border:none;
+    border-radius:0;
+    margin-bottom:15px;
+}
+
+.articulos
+{width:60%;
+}
+
+.articulo{
+    background:rgb(210, 210, 210);
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:10px;
+}
+
+.articulo img{
+    width: 100px;  
+    height: auto;  
+    display:block;
+}
+.articulo img.left{
+    float:left;
+    margin:10px 15px 10px 0;
+    padding:6px;
+    border:1px solid #ccc;
+    background:#fff;
+}
+.articulo img.right{
+    float:right;
+    margin:10px 0 10px 15px;
+    padding:6px;
+    border:1px solid #ccc;
+    background:#fff;
+}
+.articulo p{
+    text-align:justify;
+}
+.articulo{ 
+    overflow:auto;
+}
+
+.formulario{
+    width:30%;
+    background:#d9d3d3;
+    padding:18px;
+    border:1px solid #aaa;
+    border-radius:10px;
+}
+
+.formulario h3{
+    margin:0 0 12px 0;
+    text-align:center;
+    font-size:1.1em;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.formulario .form-inner{
+    padding:6px 8px;
+}
+
+.form-row{
+    display:flex;
+    align-items:center;
+    margin-bottom:12px;
+}
+
+.form-row label{
+    width:80px;
+    font-weight:bold;
+    font-size:0.95em;
+}
+
+.form-row input[type="text"],
+.form-row input[type="date"],
+.form-row input[type="time"]{
+    flex:1;
+    padding:6px 8px;
+    border:1px solid #999;
+    border-radius:4px;
+    background:#fff;
+}
+
+.form-row.form-actions{
+    justify-content:center;
+}
+
+.btn{
+    padding:6px 10px;
+    border-radius:6px;
+    border:1px solid #888;
+    background:#eee;
+    cursor:pointer;
+}
+
+footer{ 
+    text-align:center;
+    padding:20px;
+    background:#fff;
+    margin-top:20px;
+    border:1px solid #ccc;
+    border-radius:10px;
+}
